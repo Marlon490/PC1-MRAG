@@ -8,7 +8,9 @@ public class PC1MRAG {
         
         System.out.println("Quinto");
         
+        System.out.println("Computacion");
         
+        System.out.println("A");
     }
     
 }
